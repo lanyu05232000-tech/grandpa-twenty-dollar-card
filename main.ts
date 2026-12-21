@@ -13,4 +13,4 @@ if (line.length > 200) throw new Error("over the 200-char limit");
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n");
-console.log(line);
+console.log(`${line} (${line.length}/200)`);
